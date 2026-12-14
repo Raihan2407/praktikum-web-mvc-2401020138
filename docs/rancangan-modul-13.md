@@ -2,7 +2,7 @@
 
 Tujuan. Praktik ini merancang aplikasi katalog buku laboratorium dengan pembagian hak akses admin dan pembaca, sebagai persiapan implementasi pada Modul 14. Tidak ada kode fitur baru yang ditambahkan pada modul ini.
 
-Kebutuhan pengguna. Sumber kebutuhan: Simulasi mandiri berdasarkan alur penggunaan aplikasi katalog buku. Hasil simulasi menunjukkan bahwa admin membutuhkan fitur pencarian, filter kategori, serta pengelolaan data buku. Sementara itu, pembaca membutuhkan fitur pencarian dan filter kategori tanpa hak untuk mengubah data.
+Kebutuhan pengguna. Sumber kebutuhan: Simulasi mandiri berdasarkan peran admin dan pembaca. Admin mengelola data buku saat diperlukan dan membutuhkan fitur pencarian, filter kategori, serta tambah, ubah, dan hapus buku untuk memudahkan pengelolaan ketika jumlah buku semakin banyak. Pengguna selain admin tidak diperbolehkan mengubah data. Sementara itu, pembaca mencari buku berdasarkan judul atau kategori dan membutuhkan fitur pencarian serta filter kategori tanpa memerlukan akses untuk menambah, mengubah, atau menghapus data.
 
 Pengguna	Masalah	Kebutuhan
 Admin	Daftar buku sulit ditelusuri	Cari judul, filter kategori, tambah, ubah, hapus
@@ -51,4 +51,4 @@ No	Langkah praktik	Bukti selesai
 4	Uji CRUD, larangan pembaca, relasi	Tabel uji terisi
 5	Commit dan laporan	Riwayat Git dan screenshot asli
 
-Rencana repository. Branch main dipertahankan sebagai versi yang berjalan, dan Modul 14 memakai branch praktik/filter-buku. Perubahan dibatasi pada controller index, view daftar, serta tes dan dokumentasi.
+Rencana repository. Branch   main dipertahankan sebagai versi yang berjalan, dan Modul 14 memakai branch praktik/filter-buku. Perubahan dibatasi pada controller index, view daftar, serta tes dan dokumentasi.

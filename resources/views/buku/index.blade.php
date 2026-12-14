@@ -6,8 +6,6 @@
 </head>
 <body>
     <h1>Daftar Buku</h1>
-        <h1>Daftar Buku</h1>
-
     @if ($errors->any())
         <ul>
             @foreach ($errors->all() as $pesan)
@@ -15,8 +13,6 @@
             @endforeach
         </ul>
     @endif
-
-    <p>Masuk sebagai {{ auth()->user()->name }} ({{ auth()->user()->role }})</p>
 
     <p>Masuk sebagai {{ auth()->user()->name }} ({{ auth()->user()->role }})</p>
 

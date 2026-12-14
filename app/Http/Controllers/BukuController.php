@@ -44,18 +44,23 @@ class BukuController extends Controller
                 ]);
             }
 
-    public function store(Request $request): RedirectResponse
-    {
-        $data = $request->validate([
-            'kode' => ['required', 'max:10', 'unique:bukus,kode'],
-            'judul' => ['required', 'max:255'],
-            'kategori_id' => ['required', 'exists:kategoris,id'],
-        ]);
+    
+        public function store(Request $request): RedirectResponse
+        {
+            $data = $request->validate([
+                'kode' => ['required', 'max:10', 'unique:bukus,kode'],
+                'judul' => ['required', 'max:255'],
+                'kategori_id' => ['required', 'exists:kategoris,id'],
+            ], [
+                'kode.required' => 'Kode buku wajib diisi.',
+                'kode.max' => 'Kode buku maksimal 10 karakter.',
+                'kode.unique' => 'Kode buku sudah dipakai.',
+            ]);
 
-        Buku::create($data);
+            Buku::create($data);
 
-        return redirect()->route('buku.index')->with('status', 'Buku ditambahkan.');
-    }
+            return redirect()->route('buku.index')->with('status', 'Buku ditambahkan.');
+        }
 
     public function edit(Buku $buku): View
     {
